@@ -11,11 +11,21 @@ Filtrar línia per qualsevol camp, en aquest cas pel port 80:
 # Docker
 Engegar els serveis "web" (apache + PHP + composer) i "database" (motor de base de dades mysql)
 
-`docker# docker-compose up -d`
+Des de la carpeta on es troba l'arxiu `docker-compose.yaml`
+
+`docker-compose up -d`
+
+o bé
+
+`docker compose up -d`
 
 Parar els serveis
 
 `docker-compose stop`
+
+o bé
+
+`docker compose stop`
 
 Conèixer estat dels contenidors
 
@@ -23,6 +33,12 @@ Conèixer estat dels contenidors
 
 # Symfony
 Creació de base de dades (definida al fitxer .env)
+
+En primer lloc cal accedir al shell del contenidor `docker_web`, obtenint el `id` del contenidor mitjançant `docker ps` i fent:
+
+`docker exec -it id_del_contenidor_docker_web /bin/bash`
+
+En segón lloc enllaçarem la base de dades amb doctrine
 
 `php bin/console doctrine:database:create`
 
