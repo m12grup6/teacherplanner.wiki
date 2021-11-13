@@ -11,7 +11,7 @@ Filtrar línia per qualsevol camp, en aquest cas pel port 80:
 # Docker
 Engegar els serveis "web" (apache + PHP + composer) i "database" (motor de base de dades mysql)
 
-Des de la carpeta on es troba l'arxiu `docker-compose.yaml`
+Cal fer-ho des de la carpeta on es troba l'arxiu `docker-compose.yaml`
 
 `docker-compose up -d`
 
