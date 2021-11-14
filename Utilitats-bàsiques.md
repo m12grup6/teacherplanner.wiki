@@ -31,6 +31,10 @@ Conèixer estat dels contenidors
 
 `docker ps`
 
+Netejar caché dels contenidors no actius:
+
+`docker system prune -a`
+
 # Symfony
 Creació de base de dades (definida al fitxer .env)
 
