@@ -8,7 +8,7 @@ Webpack es configura mitjançant l'arxiu `www/teacher_planner/webpack.config.js`
 
 TeacherPlanner es basa en una configuració bàsica de Webpack Encore que agafa els arxius css i js que trobem a `www/teacher_planner/assets`, els processa i els escup a `www/teacher_planner/public/build`, des d'on els enllacem als templates de Twig.
 
-La configuració de Webpack Encore a TeacherPlanner inclou els moduls de [BabelJS](https://babeljs.io/) per usar funcions avançades de JS en qualsevol navegador, i de [SASS](https://sass-lang.com/) que estén la sintaxis disponible pels arxius CSS.
+La configuració de Webpack Encore a TeacherPlanner inclou els moduls de [BabelJS](https://babeljs.io/) per usar funcions avançades de JS en qualsevol navegador, [SASS](https://sass-lang.com/) que estén la sintaxis disponible pels arxius CSS, així com PostCSS amb AutoPrefixer que es configuren en els arxius `www/teacher_planner/postcss.config.js` i `www/teacher_planner/.browserlistrc`
 
 ## Instal·lació
 
