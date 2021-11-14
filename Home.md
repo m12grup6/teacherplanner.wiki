@@ -1,1 +1,77 @@
 Welcome to the teacherplanner wiki!
+
+
+
+
+## # Estructura de fitxers
+Per tal d'estructurar els fitxers hem seguit l'estandar de Symfony, de manera que tenim la següent estructura de carpetes dins la carpeta SRC.
+* Controller: on s'han desenvolupat el mètodes del controller de les diferents entitats o classes.
+* Entity: on estan les classes del projecte.
+* Form: on s'inclouen els formularis de l'aplicació
+* Repository: on s'inclouran els mètodes que tenen la lògica de queries. 
+
+Per altra banda, tenim la carpeta templates on es guarden els fitxers twig que contenen la lógica del front amb html i js. 
+
+## Controllers
+
+### Subject Controller
+
+Method: addSubject
+* Descripció: Mètode per afegir una assignatura i grabar-la a la BBDD.
+* @Route ("/add", name="app_subject")
+* @param request $request informació del formulari subject que ens envien per tal d'afegir l'assignatura a la BBDD.
+
+
+Method: showSubjects
+* Descripció: Mètode per llistar totes les assignatures guardades a BBDD. 
+* @Route("/", name="app_getSubjects")
+
+Method: deleteSubject
+* Descripció: Mètode per borrar l'assignatura pasada per paràmetre
+* @Route("/delete/{id}", name="app_deleteSubjects")
+* @param Integer $id id de l'assignatura a borrar.
+
+Method: updateSubject
+* Descripció: Mètode per editar l'assignatura pasada per paràmetre
+* @Route("/edit/{id}", name="app_updateSubjects")
+* @param Integer $id id de l'assignatura a editar.
+
+
+Method: detailSubject
+* Descripció: Mètode per mostrar el detall d'una assignatura. Mostra el valor dels seus atributs.
+* @Route("/{id}", name="app_detailSubject")
+* @param Subject $subject objecte subject amb les dades de l'assignatura.
+
+     
+    
+### Course Controller
+
+Method: addCourse
+* Descripció: Mètode per afegir un curs i grabar-lo a la BBDD.
+* @Route("/add", name="app_course")
+* @param request $request informació del formulari curs que ens envien per tal d'afegir el curs a la BBDD. 
+
+Method: showCourses
+* Descripció: Mètode per llistar tots els cursos donats d'alta. 
+* @Route("/", name="app_getCourses")
+
+Method: deleteCourse
+* Descripció: Mètode per borrar el curs passat per paràmetre.
+* @Route("/delete/{id}", name="app_deleteCourses")
+* @param Integer $id id del curs a borrar.
+
+Method: updateCourse
+* Descripció: Mètode per editar el curs per paràmetre
+* @Route("/edit/{id}", name="app_editCourses")
+* @param Integer $id id del curs a editar.
+
+Method: detailCourse
+* Descripció: Mètode per mostrar el detall d'un curs. Mostra el valor dels seus atributs.
+* @Route("/{id}", name="app_detailCourses")
+* @param Course $course objecte subject amb les dades de l'assignatura.
+
+Method: showSubjectsByCourse
+* Descripció: Mètode que retorna les assignatures associades a un curs. 
+* @Route("/{id}/showsubjects", name="app_subjectByCourse")
+* @param Integer $id id del curs del qual es vol obtenir el llistat d'assignatures que pengen d'ell.
+ 
