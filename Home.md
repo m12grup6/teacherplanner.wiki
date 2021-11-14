@@ -1,7 +1,8 @@
 Welcome to the teacherplanner wiki!
 
 ## Diagrama de base de dades
-![diagramaBBDDTeacherPlanner](https://dbdiagram.io/d/61731afb6239e146477e6749)
+
+[Diagrama BBDD Teacher Planner](https://dbdiagram.io/d/61731afb6239e146477e6749)
 
 Taula teacher: aquesta taula recull l'entitat professor. Els professors que s'afegeixin a l'aplicatiu, es graben en aquesta taula. 
 
