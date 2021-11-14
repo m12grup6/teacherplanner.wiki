@@ -12,6 +12,21 @@ Per tal d'estructurar els fitxers hem seguit l'estandar de Symfony, de manera qu
 
 Per altra banda, tenim la carpeta templates on es guarden els fitxers twig que contenen la lógica del front amb html i js. 
 
+## Entities
+
+### Subject Entity
+La classe assignatura té els següents atributs:
+* id: codi de l'assignatura. És un integer. 
+* name: nom de l'assignatura. És un string i com a màxim pot tenir 50 caracters.
+* course_id: el id del curs al qual pertany l'assignatura. Per exemple, a Primer. És un integer.
+* hours_week: el número d'hores que s'imparteix a la setmana aquesta assignatura. No pots ser inferior a 0h.
+
+### Course Entity
+La classe course té els següents atributs:
+* id: codi del curs. És un integer.
+* name: nom de del curs. És un string i com a màxim pot tenir 30 caracters.
+* cicle: el cicle al qual pertany el curs: Primària o Secundaria. És un string. 
+
 ## Controllers
 
 ### Subject Controller
