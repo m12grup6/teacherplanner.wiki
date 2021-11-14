@@ -26,7 +26,7 @@ Webpack assumeix tres entorns d'execució de tasques, `dev` (per desenvolupament
 
 A diferència de `production`, a l'entorn `dev` WebPack no minimitza els arxius JS i CSS, afavorint el debugging.
 
-Per executar les tasques de Webpack a l'entorn `dev` cal còrrer:
+Per executar les tasques de Webpack a l'entorn `dev` cal còrrer (a la carpeta `www/teacher_planner`):
 
 `npm run encore dev` o bé `./node_modules/.bin/encore dev`
 
