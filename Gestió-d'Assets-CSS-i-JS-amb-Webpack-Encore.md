@@ -36,9 +36,19 @@ Per fer que Webpack executi tasques de forma automàtica quan modifiquem els arx
 
 **Important** Si modifiquem l'arxiu `www/teacher_planner/webpack.config.js` cal parar i tornar a executar `./node_modules/.bin/encore dev watch`
 
+## Possibles errors
 
+En aquests moments hi ha un problema entre les últimes versions de Node i les de Webpack Encore.
 
+Si en arrancar Encore rebem un error com:
 
+```error:0308010C:digital envelope routines::unsupported```
+
+Podem executar el següent codi al terminal, just abans d'executar Encore:
+
+export NODE_OPTIONS=--openssl-legacy-provider
+
+És possible que calgui incloure aquest codi entre les comandes del docker.
 
 
 
