@@ -51,3 +51,9 @@ Update de la base de dades (segons les entitats definides)
 `php bin/console doctrine:schema:update --force`
 
 [Més informació a prop de doctrine (interficie de base de dades amb symfony)](https://symfony.com/doc/current/doctrine.html)
+
+Funció debug al costat servidor per veure qualsevol element al moment d'execució
+
+`php bin/console server:dump`
+
+[Més informació a prop de VarDumper (funció per fer debug al costat servidor)](https://symfony.com/doc/current/components/var_dumper.html)
