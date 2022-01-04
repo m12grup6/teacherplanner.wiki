@@ -116,3 +116,20 @@ La classe user té els següents atributs:
 * @Route("/{id}/showsubjects", name="app_subjectByCourse")
 * @param Integer $id id del curs del qual es vol obtenir el llistat d'assignatures que pengen d'ell.
  
+### Schedule Controller
+
+**Method: showSchedule**
+* Descripció: Mètode que retorna l'horari per mostrar-ho al front.
+* @Route("/", name="app_showSchedule")
+
+**Method: generateSchedule**
+* Descripció: Mètode que borra l'horari anterior cridant amb mètode deleteSchedules per posteriorment cridar al mètode generateProposedSchedule per generar un nou horari. Redirecciona a la pàgina que mostra l'horari.
+* @Route("/generate", name="app_generateSchedule")
+
+**Method: generateProposedSchedule**
+* Descripció: Mètode que genera una proposta d'horari tenint en compte les restriccions dels profes i els espais lliures de cada curs. 
+* @return Array $proposal retorna una array d'horaris, entenent com a horari el dia-hora en que una assignatura es donara per un professor.
+
+**Method: deleteSchedule**
+* Descripció: Mètode que esborra els schedules actuals a la base de dades.
+
