@@ -35,13 +35,18 @@ Per altra banda, tenim la carpeta templates on es guarden els fitxers twig que c
 ## Entities
 
 ### Course Entity
-La classe course té els següents atributs:
+La classe course fa referència als cursos (1º Primària, 2º Primària, etc.) i té els següents atributs:
 * id: codi del curs. És un integer.
 * name: nom de del curs. És un string i com a màxim pot tenir 30 caracters.
 * cicle: el cicle al qual pertany el curs: Primària o Secundaria. És un string. 
 
 ### Schedule Entity
-La classe schedule té els següents atributs:
+La classe schedule fa referència a l'horari. Cada forat de l'horari entès com el dia i hora en què una assignatura s'impartirà per un professor és una entitat schedule. Un horari serà un array de schedules. La classe schedule té els següents atributs:
+* id:identificador del dia i hora en què una assignatura es donarà per un professor. 
+* day:dia de la setmana en què es donarà l'assignatura (va de dilluns a divendres). 
+* hour: franja horària en la que es donarà l'assignatura (ex. de 08:00:00 a 09:00:00)
+* teacher:professor que impartirà l'assignatura. 
+* subject: assignatura impartida. 
 
 ### Subject Entity
 La classe assignatura té els següents atributs:
