@@ -133,3 +133,12 @@ La classe user té els següents atributs:
 **Method: deleteSchedule**
 * Descripció: Mètode que esborra els schedules actuals a la base de dades.
 
+**Method: createTeacherScheduleAvailability**
+* Descripció: Mètode que crea la matriu horaria de cada professor. Aquesta matriu serveix per bloquejar el seu horari quan se'ls hi assigni una hora.
+* @return Array matriu horaria de cada professor. 
+
+**Method: checkTeacherConstraints**
+* Descripció: Mètode que retorna true si el dia i hora proposats per una assignatura i un professor és dins d'una restricció horària del professor que donarà l'assignatura.
+* @param Array $franja dia i hora proposats per una assignatura
+* @param Array $constraints indisponibilitat del professor
+* @return Boolean false si no hi ha incompatibilitat; true si es solapa el dia i hora amb les restriccions del professor. 
