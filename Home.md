@@ -34,6 +34,15 @@ Per altra banda, tenim la carpeta templates on es guarden els fitxers twig que c
 
 ## Entities
 
+### Course Entity
+La classe course té els següents atributs:
+* id: codi del curs. És un integer.
+* name: nom de del curs. És un string i com a màxim pot tenir 30 caracters.
+* cicle: el cicle al qual pertany el curs: Primària o Secundaria. És un string. 
+
+### Schedule Entity
+La classe schedule té els següents atributs:
+
 ### Subject Entity
 La classe assignatura té els següents atributs:
 * id: codi de l'assignatura. És un integer. 
@@ -41,11 +50,8 @@ La classe assignatura té els següents atributs:
 * course_id: el id del curs al qual pertany l'assignatura. Per exemple, a Primer. És un integer.
 * hours_week: el número d'hores que s'imparteix a la setmana aquesta assignatura. No pots ser inferior a 0h.
 
-### Course Entity
-La classe course té els següents atributs:
-* id: codi del curs. És un integer.
-* name: nom de del curs. És un string i com a màxim pot tenir 30 caracters.
-* cicle: el cicle al qual pertany el curs: Primària o Secundaria. És un string. 
+### User Entity
+La classe user té els següents atributs:
 
 ## Controllers
 
