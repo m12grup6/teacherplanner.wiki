@@ -2,25 +2,17 @@ Welcome to the teacherplanner wiki!
 
 ## Diagrama de base de dades
 
-[Diagrama BBDD Teacher Planner](https://dbdiagram.io/d/61731afb6239e146477e6749)
+[Diagrama BBDD Teacher Planner](https://dbdiagram.io/d/61dc8224f8370f0a2eeecb7e)
 
-Taula teacher: aquesta taula recull l'entitat professor. Els professors que s'afegeixin a l'aplicatiu, es graben en aquesta taula. 
+Taula teacher: aquesta taula recull l'entitat usuari. Els professors que s'afegeixin a l'aplicatiu, es graben en aquesta taula. El professor podrà ser admin (coordinador) o simplement professor (nomès tindrà lectura sobre l'aplicatiu). 
 
 Taula course:  indica els cursos disponibles. 
 
 Taula subject: aquesta taula recollirà l'entitat assignatura. Una assignatura pertany a un curs, però un curs pot tenir múltiples assignatures. 
 
-teacher_has_subject: taula auxiliar on tindrem la relació professor - assignatura. Aquesta relació serà única, però podrem tenir diversos registres sobre el mateix professor, doncs un professor podrà donar més d'una assignatura.
+Taula user_subject: taula auxiliar on tindrem la relació professor/user - assignatura. Aquesta relació serà única, però podrem tenir diversos registres sobre el mateix professor, doncs un professor podrà donar més d'una assignatura.
 
-Pel que fa a la gestió de rols, s'han creat les següents taules:
-
-Role: conté els rols disponibles.
-User: inclou tots els usuaris del aplicatiu.
-
-Per tal de persistir l'horari generat, s'han creat dues taules més:
-
-Timetable: guarda en format json l'horari generat.
-Status: com que l'horari generat es podrà acceptar o rebutjar, es crea una taula per definir els diferents estats de l'horari.
+Taula schedule: creada per tal de persistir l'horari generat. L'objecte schedule farà referència a una assignatura donada per un professor en una franja horaria determinada. Un conjunt de schedule farà l'horari final. 
 
 
 ## Estructura de fitxers
