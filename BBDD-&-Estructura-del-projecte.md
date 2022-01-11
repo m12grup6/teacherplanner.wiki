@@ -149,8 +149,8 @@ La classe user té els següents atributs:
 * Mètode que retorna l'horari d'un curs determinat
 * @param Integer $id id del curs.
 
-### Schedule Repository
-**Method: findByScheduleByCourseId()**
-* Mètode que retorna l'horari d'un curs determinat
+### Subject Repository
+**Method: findBySubjectsByCourseId()**
+* Mètode que retorna els subjects d'un curs determinat
 * @param Integer $id id del curs.
 
