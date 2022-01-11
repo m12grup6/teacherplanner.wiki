@@ -50,6 +50,40 @@ La classe user té els següents atributs:
 
 ## Controllers
 
+### Registre Controller
+
+**Method: index**
+* Descripció: Endpoint amb el formulari i controlador de registre
+* @Route ("/register", name="app_registerAdmin")
+
+### Security Controller
+
+**Method: login**
+* Descripció: Mètode per realitzar el login
+* @Route ("/login", name="app_login")
+
+**Method: logout**
+* Descripció: Mètode per realitzar la desconnexió de variables de sessió
+* @Route ("/logout", name="app_logout")
+
+**Method: homepage**
+* Descripció: Redirecció inicial cap al controller de login. Aquest comprovarà si ja està iniciat.
+* @Route ("/", name="homepage")
+
+### Reset Password Controller
+
+**Method: request**
+* Descripció: Mostra i processa el formulari de petició reset de contrasenya
+* @Route ("/", name="app_forgot_password_request")
+
+**Method: checkEmail**
+* Descripció: Confirmació de la pàgina després de que un usuari hagi demanat reset de password
+* @Route ("/check-email", name="app_check_email")
+
+**Method: reset**
+* Descripció: Valida i processa el reset de la URL que ha arribat des del email
+* @Route ("/reset/{token}", name="app_reset_password")
+
 ### Subject Controller
 
 **Method: addSubject**
@@ -142,15 +176,15 @@ La classe user té els següents atributs:
 
 ### Course Repository
 **Method: getAllCourses()**
-* Mètode que retorna tots els cursos disponibles
+*Mètode que retorna tots els cursos disponibles
 
 ### Schedule Repository
 **Method: findByScheduleByCourseId()**
 * Mètode que retorna l'horari d'un curs determinat
 * @param Integer $id id del curs.
 
-### Subject Repository
-**Method: findBySubjectsByCourseId()**
-* Mètode que retorna els subjects d'un curs determinat
+### Schedule Repository
+**Method: findByScheduleByCourseId()**
+* Mètode que retorna l'horari d'un curs determinat
 * @param Integer $id id del curs.
 
