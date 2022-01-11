@@ -1,5 +1,3 @@
-Welcome to the teacherplanner wiki!
-
 ## Diagrama de base de dades
 
 [Diagrama BBDD Teacher Planner](https://dbdiagram.io/d/61dc8224f8370f0a2eeecb7e)
