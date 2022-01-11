@@ -137,3 +137,20 @@ La classe user té els següents atributs:
 * @param Array $franja dia i hora proposats per una assignatura
 * @param Array $constraints indisponibilitat del professor
 * @return Boolean false si no hi ha incompatibilitat; true si es solapa el dia i hora amb les restriccions del professor. 
+
+## Repository
+
+### Course Repository
+**Method: getAllCourses()**
+*Mètode que retorna tots els cursos disponibles
+
+### Schedule Repository
+**Method: findByScheduleByCourseId()**
+* Mètode que retorna l'horari d'un curs determinat
+* @param Integer $id id del curs.
+
+### Schedule Repository
+**Method: findByScheduleByCourseId()**
+* Mètode que retorna l'horari d'un curs determinat
+* @param Integer $id id del curs.
+
