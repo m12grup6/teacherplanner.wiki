@@ -1,4 +1,4 @@
-Teacher Planner és una aplicació web per a centres educatius, que genera **automàticament** els horaris de diversos cursos, assignatures i docents.
+Teacher Planner és una aplicació web per a centres educatius, que genera <u>automàticament</u> els horaris de diversos cursos, assignatures i docents.
 
 Per generar el millor horari Teacher Planner té en compte les restriccions horàries de cada docent, les seves hores de docència setmanal, les hores setmanals de cada assignatura, així com que no es solapin assignatures i docents.
 
