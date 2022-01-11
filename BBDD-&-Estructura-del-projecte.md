@@ -142,7 +142,7 @@ La classe user té els següents atributs:
 
 ### Course Repository
 **Method: getAllCourses()**
-*Mètode que retorna tots els cursos disponibles
+* Mètode que retorna tots els cursos disponibles
 
 ### Schedule Repository
 **Method: findByScheduleByCourseId()**
